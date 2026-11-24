@@ -13,11 +13,8 @@ const Footer = () => {
               <img src={logo} alt="Detach" className="w-7 h-7 rounded-lg" />
               <span className="text-lg font-bold">Detach</span>
             </div>
-            <p className="text-sm text-muted-foreground leading-relaxed mb-2">
-              An app blocker for iPhone and Android that uses a physical card to make quitting your session feel intentional, not accidental.
-            </p>
             <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-              Detach is owned and operated by LUMINA TECHNOLOGIES LLC.
+              An app blocker for iPhone and Android that uses a physical card to make quitting your session feel intentional, not accidental.
             </p>
             <StoreBadges compact />
           </div>
