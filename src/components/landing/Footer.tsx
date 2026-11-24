@@ -13,8 +13,11 @@ const Footer = () => {
               <img src={logo} alt="Detach" className="w-7 h-7 rounded-lg" />
               <span className="text-lg font-bold">Detach</span>
             </div>
-            <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+            <p className="text-sm text-muted-foreground leading-relaxed mb-2">
               An app blocker for iPhone and Android that uses a physical card to make quitting your session feel intentional, not accidental.
+            </p>
+            <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+              Detach is owned and operated by LUMINA TECHNOLOGIES LLC.
             </p>
             <StoreBadges compact />
           </div>
@@ -49,7 +52,7 @@ const Footer = () => {
         </div>
 
         <div className="pt-6 border-t border-border/50 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground/60">
-          <span>© {new Date().getFullYear()} Detach. All rights reserved.</span>
+          <span>© 2026 LUMINA TECHNOLOGIES LLC. All rights reserved.</span>
           <a
             href="https://fazier.com/launches/getdetach.app"
             target="_blank"

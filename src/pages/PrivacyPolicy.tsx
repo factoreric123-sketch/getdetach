@@ -34,6 +34,9 @@ const PrivacyPolicy = () => {
           <section>
             <h2 className="text-xl font-bold mb-3">Overview</h2>
             <p className="text-muted-foreground mb-3">
+              Detach is owned and operated by LUMINA TECHNOLOGIES LLC ("Lumina," "we," "us," or "our"), the legal entity responsible for the Detach apps and the getdetach.app website.
+            </p>
+            <p className="text-muted-foreground mb-3">
               Detach does not require an account. This policy covers the Detach apps for iPhone and Android and the getdetach.app website.
             </p>
             <p className="text-muted-foreground mb-3">

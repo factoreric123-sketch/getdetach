@@ -33,6 +33,9 @@ const Terms = () => {
         <div className="space-y-8 text-secondary-foreground leading-relaxed">
           <section>
             <h2 className="text-xl font-bold mb-3">Acceptance of Terms</h2>
+            <p className="text-muted-foreground mb-3">
+              Detach is owned, provided, and operated by LUMINA TECHNOLOGIES LLC ("Lumina," "we," "us," or "our").
+            </p>
             <p className="text-muted-foreground">
               By downloading and using Detach, you agree to be bound by these Terms and Conditions.
               If you do not agree to these terms, please do not use the app.
