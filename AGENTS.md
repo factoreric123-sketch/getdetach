@@ -2,4 +2,5 @@
 - Keep the uploaded six-digit QR pool and per-order assignments private in the database; the email image is one shared detach-unlock-qr.png hosted in the existing email-assets bucket so mail clients can display and print it.
 - Public trial access uses the existing shared printable QR in a dedicated dialog; never expose or consume private paid-order activation codes for trials.
 - Keep Guardian legal content in its own route component, separate from the main Detach privacy policy, so the two products' disclosures remain independent.
+- Keep the link-in-bio page static with labels and destinations centralized in linksConfig; unverified social URLs remain null to avoid fabricated destinations.
 - Assign confirmation order numbers through the service-role-only `get_or_create_order_number` RPC keyed by Stripe checkout session in both confirmation send paths; a unique nullable confirmation code and per-session transaction lock keep new random numbers collision-safe and retry-stable while preserving historical identity-based numbers privately.
