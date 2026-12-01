@@ -8,8 +8,9 @@ export const linksConfig = {
   title: "Detach | Less scrolling. More living.",
   links: [
     { label: "Shop Detach", url: `${SITE}/shop`, icon: "shop", primary: true },
-    { label: "Download for iPhone", url: APP_STORE_URL, icon: "apple" },
-    { label: "Download for Android", url: GOOGLE_PLAY_URL, icon: "play" },
+    { label: "App Store", url: APP_STORE_URL, icon: "apple" },
+    { label: "Play Store", url: GOOGLE_PLAY_URL, icon: "play" },
+    { label: "Detach Best Practices", url: `${SITE}/best-practices`, icon: "practices" },
     { label: "Detach Guardian | Parental Controls", url: "https://detachguardian.com", icon: "guardian" },
     { label: "Contact & Support", url: `${SITE}/contact`, icon: "contact" },
   ],

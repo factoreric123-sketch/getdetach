@@ -3,4 +3,5 @@
 - Public trial access uses the existing shared printable QR in a dedicated dialog; never expose or consume private paid-order activation codes for trials.
 - Keep Guardian legal content in its own route component, separate from the main Detach privacy policy, so the two products' disclosures remain independent.
 - Keep the link-in-bio page static with labels and destinations centralized in linksConfig; unverified social URLs remain null to avoid fabricated destinations.
+- Keep Detach best-practice guidance in its own static route linked from linksConfig, so the link-in-bio page stays concise without changing homepage navigation.
 - Assign confirmation order numbers through the service-role-only `get_or_create_order_number` RPC keyed by Stripe checkout session in both confirmation send paths; a unique nullable confirmation code and per-session transaction lock keep new random numbers collision-safe and retry-stable while preserving historical identity-based numbers privately.

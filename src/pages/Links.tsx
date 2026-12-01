@@ -1,12 +1,12 @@
 import { useEffect } from "react";
-import { ArrowUpRight, ShoppingBag, ShieldCheck, Mail, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, ShoppingBag, ShieldCheck, Mail, BookOpen, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png";
 import { linksConfig } from "@/data/linksConfig";
 import { setCanonical, resetCanonical, setSocialMeta, resetSocialMeta } from "@/lib/canonical";
 
 const icons: Record<string, LucideIcon> = {
-  shop: ShoppingBag, guardian: ShieldCheck, contact: Mail,
+  shop: ShoppingBag, guardian: ShieldCheck, contact: Mail, practices: BookOpen,
 };
 
 function LinkIcon({ name }: { name: string }) {
