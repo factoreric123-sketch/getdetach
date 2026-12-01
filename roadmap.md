@@ -1,6 +1,6 @@
 # Roadmap
 - [x] Build and verify the static Detach /links page without changing the homepage.
-- [ ] Activate social profile links once the official URLs are provided (waiting on user).
+- [x] Remove the social profile links from /links at the user's request, so no official URLs are needed.
 - [x] Create Charlene Bond’s affiliate link and verify her private dashboard with Stephanie’s commission rates.
 - [x] Add stable unique order numbers to confirmation emails and verify deployment.
 - [x] Replace the getting-started email with QR setup instructions and shared iOS activation code.
