@@ -12,13 +12,18 @@ const icons: Record<string, LucideIcon> = {
 function LinkIcon({ name }: { name: string }) {
   const Icon = icons[name];
   if (Icon) return <Icon aria-hidden="true" className="h-5 w-5" strokeWidth={1.7} />;
-  return (
-    <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true" className="h-5 w-5">
-      {name === "apple" ? (
+  if (name === "apple") {
+    return (
+      <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true" className="h-5 w-5">
         <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" />
-      ) : (
-        <><path d="M3 2.5v19L14 12Z" /><path d="m5 1 13 7-3 3ZM5 23l13-7-3-3Z" opacity=".6" /><path d="m16 12 3-3 3 2a1.2 1.2 0 0 1 0 2l-3 2Z" /></>
-      )}
+      </svg>
+    );
+  }
+  return (
+    <svg viewBox="0 0 48 54" fill="none" aria-hidden="true" className="h-5 w-5">
+      <path d="M5 4.5 31.8 27 5 49.5V4.5Z" fill="currentColor" />
+      <path d="m31.8 27 7.7-6.5c2.5-2.1 2.5-5.3-.1-7.1L9.4 1.1A8.2 8.2 0 0 0 5 0v4.5L31.8 27Z" fill="currentColor" opacity=".72" />
+      <path d="m31.8 27 7.7 6.5c2.5 2.1 2.5 5.3-.1 7.1L9.4 52.9A8.2 8.2 0 0 1 5 54v-4.5L31.8 27Z" fill="currentColor" opacity=".48" />
     </svg>
   );
 }
