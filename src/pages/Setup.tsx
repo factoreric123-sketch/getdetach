@@ -31,6 +31,7 @@ const sections = [
   { id: "part-2", label: "Part 2", title: "Make it stick" },
   { id: "part-3", label: "Part 3", title: "Everyday use" },
   { id: "part-4", label: "Part 4", title: "Extras" },
+  { id: "best-practices", label: "Tips", title: "Best practices" },
   { id: "need-help", label: "Help", title: "Need help?" },
 ];
 
@@ -129,6 +130,13 @@ const Extra = ({ title, picture, children }: { title: string; picture: Picture; 
   </section>
 );
 
+const tips = [
+  { title: "Give your card a home", text: "Keep it somewhere you have to get up to reach, like the kitchen. Not in your pocket or next to your phone." },
+  { title: "Block distractions, not essentials", text: "Start with the apps you open without thinking. Leave maps, messages and work apps open." },
+  { title: "Start small", text: "Try one short session a day. Add more once it feels easy." },
+  { title: "Use schedules", text: "Protect the times that matter, like work, meals or bedtime." },
+];
+
 const help: { question: string; answer: ReactNode }[] = [
   {
     question: "My apps didn't lock",
@@ -174,8 +182,9 @@ const Setup = () => {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-8">
             <h1 className="text-4xl md:text-5xl font-bold mb-4 tracking-tight !leading-[1.15]">Set up Detach</h1>
-            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-xl mx-auto">
-              Takes about 10 minutes. Have your iPhone and your Detach card ready.
+            <p className={`${BODY} max-w-xl mx-auto`}>
+              <B>Using an iPad?</B> iPads can't scan the card. Use a QR code instead.{" "}
+              <a href="#ipad" className={LINK}>See how</a>.
             </p>
             <p className={`${BODY} mt-3 max-w-xl mx-auto`}>
               <B>Using Android?</B> These steps are for iPhone, so your screens may look different.{" "}
@@ -258,11 +267,6 @@ const Setup = () => {
                 <p>For apps you never want to open. They stay blocked all the time, even with no session running.</p>
                 <p>Tap <B>Always Blocked</B>, pick your apps and tap <B>Save</B>.</p>
               </Step>
-              <aside className="rounded-2xl border border-primary/30 bg-primary/10 p-5 md:p-7">
-                <p className="text-base md:text-[17px] leading-relaxed text-foreground/90">
-                  <B>Best trick:</B> start a session, then leave your card in another room or at home. No card, no easy way out.
-                </p>
-              </aside>
             </div>
           </div>
 
@@ -349,6 +353,41 @@ const Setup = () => {
                 <p>Tap <B>Schedule</B>, then <B>+</B>. Set the start time and days, then tap <B>Save Schedule</B>. Turn on <B>Timed end</B> to stop at a set time, or leave it off to end with your card.</p>
               </Extra>
             </div>
+          </div>
+
+          <div className="mb-16">
+            <PartHeader id="ipad" label="QR code" title="Using an iPad">
+              iPads can't scan the card, so you scan a printed QR code with the camera instead.
+            </PartHeader>
+            <div className="space-y-4">
+              <Step number={1} title="Turn it on">
+                <p>In Detach, tap <B>Settings</B> and turn on <B>Use a QR Code</B>. Enter the 6-digit code from your Detach email.</p>
+                <p>No code? <Link to="/contact" className={LINK}>Contact us</Link>.</p>
+              </Step>
+              <Step number={2} title="Print your QR code">
+                <p>Tap <B>Download QR Code</B>, then save and print it. Keep it away from your iPad.</p>
+              </Step>
+              <Step number={3} title="Scan it to start and end a session">
+                <p>Tap the black button and point the camera at your QR code. Do the same to end the session.</p>
+              </Step>
+            </div>
+          </div>
+
+          <div className="mb-16">
+            <PartHeader id="best-practices" label="Tips" title="Best practices">
+              Small habits that make Detach work better.
+            </PartHeader>
+            <div className="grid gap-4 md:grid-cols-2">
+              {tips.map((tip) => (
+                <section key={tip.title} className={CARD}>
+                  <h3 className="text-xl font-bold mb-2 !leading-snug">{tip.title}</h3>
+                  <p className={BODY}>{tip.text}</p>
+                </section>
+              ))}
+            </div>
+            <p className={`${BODY} mt-6 text-center`}>
+              <Link to="/best-practices" className={LINK}>See all best practices</Link>
+            </p>
           </div>
 
           <section id="need-help" className="scroll-mt-20" aria-labelledby="need-help-heading">
