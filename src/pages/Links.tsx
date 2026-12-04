@@ -1,12 +1,12 @@
 import { useEffect } from "react";
-import { ArrowUpRight, ShoppingBag, ShieldCheck, Mail, BookOpen, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, ShoppingBag, ShieldCheck, Mail, BookOpen, ListChecks, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png";
 import { linksConfig } from "@/data/linksConfig";
 import { setCanonical, resetCanonical, setSocialMeta, resetSocialMeta } from "@/lib/canonical";
 
 const icons: Record<string, LucideIcon> = {
-  shop: ShoppingBag, guardian: ShieldCheck, contact: Mail, practices: BookOpen,
+  shop: ShoppingBag, guardian: ShieldCheck, contact: Mail, practices: BookOpen, guide: ListChecks,
 };
 
 function LinkIcon({ name }: { name: string }) {
@@ -47,8 +47,8 @@ export default function Links() {
 
         <nav aria-label="Detach links" className="flex flex-col gap-3">
           {linksConfig.links.map((link) => (
-            <Button key={link.icon} asChild variant="secondary"
-              className={`relative h-auto min-h-14 w-full justify-start gap-4 rounded-lg border px-4 py-4 text-foreground motion-safe:transition-transform motion-safe:hover:-translate-y-0.5 motion-safe:active:scale-[0.99] ${"primary" in link && link.primary ? "border-foreground bg-foreground text-background hover:bg-foreground/90" : "border-border bg-card hover:border-foreground/30 hover:bg-secondary"}`}>
+            <Button key={link.label} asChild variant="secondary"
+              className="relative h-auto min-h-14 w-full justify-start gap-4 rounded-lg border px-4 py-4 text-foreground motion-safe:transition-transform motion-safe:hover:-translate-y-0.5 motion-safe:active:scale-[0.99] border-border bg-card hover:border-foreground/30 hover:bg-secondary">
               <a href={link.url} target="_blank" rel="noopener noreferrer">
                 <LinkIcon name={link.icon} />
                 <span className="flex-1 whitespace-normal text-left text-sm font-semibold leading-snug">{link.label}</span>
