@@ -27,6 +27,7 @@ import NotFound from "./pages/NotFound";
 import Unsubscribe from "./pages/Unsubscribe";
 import Links from "./pages/Links";
 import BestPractices from "./pages/BestPractices";
+import Setup from "./pages/Setup";
 
 const queryClient = new QueryClient();
 
@@ -41,6 +42,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/links" element={<Links />} />
           <Route path="/best-practices" element={<BestPractices />} />
+          <Route path="/setup" element={<Setup />} />
           <Route path="/detach-app" element={<DetachApp />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
