@@ -182,6 +182,17 @@ const Setup = () => {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-8">
             <h1 className="text-4xl md:text-5xl font-bold mb-4 tracking-tight !leading-[1.15]">Set up Detach</h1>
+            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-xl mx-auto">
+              Watch the video, or follow the written steps below.
+            </p>
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/o2kmwgItQV4?rel=0&playsinline=1"
+              title="How to set up Detach, step by step"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+              className="my-8 mx-auto block aspect-[9/16] w-full max-w-[320px] rounded-2xl border border-border bg-black"
+            />
             <p className={`${BODY} max-w-xl mx-auto`}>
               <B>Using an iPad?</B> iPads can't scan the card. Use a QR code instead.{" "}
               <a href="#ipad" className={LINK}>See how</a>.
