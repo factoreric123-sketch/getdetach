@@ -6,7 +6,6 @@ import Footer from "@/components/landing/Footer";
 import StoreBadges from "@/components/StoreBadges";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { setCanonical, resetCanonical, setSocialMeta, resetSocialMeta } from "@/lib/canonical";
-import quickQuestions from "@/assets/setup/01-quick-questions.jpg";
 import allowScreenTime from "@/assets/setup/02-allow-screen-time.jpg";
 import pickApps from "@/assets/setup/03-pick-apps.jpg";
 import emergencyUnlocks from "@/assets/setup/04-emergency-unlocks.jpg";
@@ -205,19 +204,12 @@ const Setup = () => {
 
           <div className="mb-16">
             <PartHeader id="part-1" label="Part 1" title="Set up the app">
-              Download <B>Detach</B> and open it.
+              Download <B>Detach</B>, open it and answer the 3 quick questions.
             </PartHeader>
             <StoreBadges className="justify-center mb-8" />
             <div className="space-y-4">
               <Step
                 number={1}
-                title="Answer 3 quick questions"
-                picture={{ src: quickQuestions, width: 1020, height: 1053, alt: "Detach questions screen with plus and minus buttons to set each number" }}
-              >
-                <p>Tap <B>Get Started</B>. Use <B>+</B> and <B>–</B> to set each number, then tap <B>Show me</B>. On the next screen, tap <B>Good Luck.</B></p>
-              </Step>
-              <Step
-                number={2}
                 title="Allow Screen Time access"
                 picture={{ src: allowScreenTime, width: 1020, height: 627, alt: "Apple's message saying Detach would like to access Screen Time, with the Continue button outlined" }}
               >
@@ -225,7 +217,7 @@ const Setup = () => {
                 <p>Detach needs this to block anything.</p>
               </Step>
               <Step
-                number={3}
+                number={2}
                 title="Pick what to block"
                 picture={{ src: pickApps, width: 1020, height: 959, alt: "Choose Activities list with Social and Games ticked and a blue tick button at the top" }}
               >
@@ -233,14 +225,14 @@ const Setup = () => {
                 <p>Tap the <B>blue tick</B> at the top, then <B>Continue</B>. You can change this later.</p>
               </Step>
               <Step
-                number={4}
+                number={3}
                 title="Choose your emergency unlocks"
                 picture={{ src: emergencyUnlocks, width: 1020, height: 1053, alt: "Emergency unlocks screen with the number of unlocks in blue" }}
               >
                 <p>When it asks about a schedule, tap <B>Skip for now</B>. Tap <B>Continue</B> on the screen about your card.</p>
                 <p>Emergency unlocks end a session when you don't have your card. Tap the blue number to change how many you get. Fewer is stricter. You have 24 hours to change your mind.</p>
               </Step>
-              <Step number={5} title="Finish">
+              <Step number={4} title="Finish">
                 <p>Tap <B>Continue</B> until you see <B>Start Using Detach</B>, then tap it.</p>
               </Step>
             </div>
