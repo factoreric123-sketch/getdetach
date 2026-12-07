@@ -38,6 +38,41 @@ export interface BlogPost {
 
 const baseBlogPosts: BlogPost[] = [
 {
+  "slug": "brick-night-vs-screenzen-halo",
+  "title": "Brick Night vs ScreenZen Halo: Which Bedroom App Blocker Is Worth It in 2026?",
+  "metaTitle": "Brick Night vs ScreenZen Halo: Best Bedroom App Blocker",
+  "metaDescription": "Brick Night costs $129; Halo costs $49. We compare price, range and platforms of both bedroom app blockers, plus a cheaper way to stop scrolling in bed.",
+  "excerpt": "Brick Night costs $129 and Halo costs $49. Here is how the two bedroom app blockers compare, plus a cheaper way to stop scrolling in bed.",
+  "date": "2026-12-07",
+  "content": "## The Short Answer\nBrick Night costs $129 and uses Bluetooth to block your apps inside a space around your bed during the hours you choose. ScreenZen Halo costs $49, blocks apps within an adjustable radius of up to 50 feet, and ships only in the US. If you want the cheapest way to stop scrolling in bed, a bedtime schedule plus an NFC card left outside the bedroom does the same job for less.\n\nScrolling in bed is the hardest phone habit to beat with willpower. You're tired, the lights are off, and the phone is right there. Two bedroom app blockers now promise to fix that. Here is an honest comparison of both, plus a cheaper option most reviews skip.\n\n## What Is Brick Night?\nBrick Night is the second device from Brick, the company behind the $59 magnetic NFC blocker. It launched in October 2026 and costs $129, more than twice the price of the original Brick.\n\nInstead of tapping your phone, Brick Night works automatically. You place it where you sleep, choose a time window, and pick which apps to block. When your phone enters the space, which can be up to 25 by 25 feet, those apps lock. Leave the room or reach the end of your window, and they unlock. It runs on two replaceable batteries that Brick says last more than two years, so there is nothing to charge.\n\nSeveral people can share one Brick Night through their own Brick app, which works on iPhone and Android.\n\n## What Is ScreenZen Halo?\nHalo is a small white puck made by ScreenZen, the free app known for making you pause before opening distracting apps. Halo costs $49 and works with the free ScreenZen app, with no subscription.\n\nPlace it in your bedroom, choose the apps and websites to block, and they lock whenever your phone or tablet is inside the Halo radius. You can adjust that radius up to 50 feet, so it can cover a bedroom or a desk. To scroll, you have to step out of the zone.\n\nThe catch is availability. Halo currently ships only in the US.\n\n## Brick Night vs Halo: Side by Side\n| Feature | Brick Night | ScreenZen Halo |\n|---|---|---|\n| Price | $129 | $49 |\n| Range | Up to 25 by 25 feet | Adjustable up to 50 feet |\n| Platforms | iPhone and Android | iPhone, Android and tablets |\n| Availability | Ships from Brick's store | US only |\n| Subscription | None | None |\n| Shared use | Yes | Yes |\n| Companion app | Brick app | Free ScreenZen app |\n\n## Which One Should You Buy?\nIf you live in the US and want an automatic bedroom blocker, Halo is the better value. It does the same core job as Brick Night for $80 less, and the ScreenZen app it runs on is one of the most respected free blockers available.\n\nBrick Night makes more sense if you already own a Brick and like its app. The long battery life is a real plus, but the price difference is hard to justify on features alone.\n\nBoth share one weakness. Location-based blocking only works inside the zone, so walking to the hallway unlocks everything. That is good friction, but it isn't a hard lock.\n\n## The Cheaper Way to Stop Scrolling in Bed\nYou don't need a Bluetooth device to keep your phone out of your bed. You need two things: your apps blocked at night, and the unlock key somewhere inconvenient.\n\nThat's exactly how [Detach](/) works. Detach is a free app blocker for iPhone and Android that uses a physical NFC card. Set a bedtime schedule that blocks Instagram, TikTok, YouTube, or whatever keeps you up. When the block starts, the only way to unlock those apps is to tap the Detach card against your phone.\n\nNow leave the card in the kitchen. If you want to scroll at midnight, you have to get out of bed, walk to another room, and tap the card. Most nights, you won't bother. Strict mode stops you from ending the block early from inside the app.\n\nNo batteries, no range settings, no shipping limits. The app is free, needs no account, and the [Detach card](/shop) is a one-time $9.99 purchase with free worldwide shipping and no subscription.\n\nFor more, read [how to stop scrolling before bed](/blog/how-to-stop-scrolling-before-bed), or see our full [Brick alternative guide](/blog/best-brick-alternatives-2026).\n\n### Sleep Better Without Spending $129\nBrick Night and Halo prove that physical friction works for bedtime scrolling. Detach gives you the same friction with a card you can leave anywhere. Download Detach free and [get your card for $9.99](/shop).\n\n## Frequently Asked Questions\n### How much does Brick Night cost?\nBrick Night costs $129 on Brick's website, compared with $59 for the original Brick. Brick also sells both devices as a discounted bundle.\n\n### Does Brick Night work on Android?\nYes. Brick Night works through the Brick app, which is available on both iPhone and Android.\n\n### Is ScreenZen Halo available outside the US?\nNo. Halo currently ships only in the US. The ScreenZen app itself is free and works without the Halo device.\n\n### What is the difference between Brick and Brick Night?\nThe original Brick blocks apps when you tap your phone on it, and you tap again to unlock. Brick Night blocks apps automatically using Bluetooth whenever your phone is inside your bedroom space during a chosen time window.\n\n### Can you bypass Brick Night or Halo?\nYes, by leaving the blocking zone. Both only block apps while your phone is in range, but that friction is often enough to stop late-night scrolling.\n\n### Do you need a device to stop scrolling in bed?\nNo. A bedtime app blocking schedule works well on its own, especially if the unlock method is physical. Leaving an NFC card like Detach's outside your bedroom forces you to get up before you can scroll.",
+  "faqSchema": [
+    {
+      "question": "How much does Brick Night cost?",
+      "answer": "Brick Night costs $129 on Brick's website, compared with $59 for the original Brick. Brick also sells both devices as a discounted bundle."
+    },
+    {
+      "question": "Does Brick Night work on Android?",
+      "answer": "Yes. Brick Night works through the Brick app, which is available on both iPhone and Android."
+    },
+    {
+      "question": "Is ScreenZen Halo available outside the US?",
+      "answer": "No. Halo currently ships only in the US. The ScreenZen app itself is free and works without the Halo device."
+    },
+    {
+      "question": "What is the difference between Brick and Brick Night?",
+      "answer": "The original Brick blocks apps when you tap your phone on it, and you tap again to unlock. Brick Night blocks apps automatically using Bluetooth whenever your phone is inside your bedroom space during a chosen time window."
+    },
+    {
+      "question": "Can you bypass Brick Night or Halo?",
+      "answer": "Yes, by leaving the blocking zone. Both only block apps while your phone is in range, but that friction is often enough to stop late-night scrolling."
+    },
+    {
+      "question": "Do you need a device to stop scrolling in bed?",
+      "answer": "No. A bedtime app blocking schedule works well on its own, especially if the unlock method is physical. Leaving an NFC card like Detach's outside your bedroom forces you to get up before you can scroll."
+    }
+  ]
+},
+{
   "slug": "foqos-alternative-for-android",
   "title": "Foqos Alternative for Android: Best NFC App Blockers in 2026",
   "metaTitle": "Foqos Alternative for Android: Best NFC App Blockers 2026 | Detach",
