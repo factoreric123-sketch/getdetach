@@ -28,6 +28,7 @@ export type Database = {
           quantity: number
           stripe_session_id: string
         }
+        ComputedFields: never
         Insert: {
           affiliate_code: string
           amount_total_cents?: number
@@ -70,6 +71,7 @@ export type Database = {
           us_commission_cents: number
           us_commission_magnet_cents: number | null
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           code: string
@@ -119,6 +121,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content_html?: string | null
           content_markdown?: string | null
@@ -172,6 +175,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -204,6 +208,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -232,6 +237,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -260,6 +266,7 @@ export type Database = {
           stripe_payment_intent_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cancelled_at?: string | null
           created_at?: string
@@ -291,6 +298,7 @@ export type Database = {
           recipient_email: string
           stripe_session_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -312,6 +320,7 @@ export type Database = {
           order_number: number
           stripe_session_id: string
         }
+        ComputedFields: never
         Insert: {
           confirmation_code?: string | null
           created_at?: string
@@ -334,6 +343,7 @@ export type Database = {
           stripe_session_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -359,6 +369,7 @@ export type Database = {
           sent_out: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -388,6 +399,7 @@ export type Database = {
           stripe_session_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_name?: string | null
@@ -420,6 +432,7 @@ export type Database = {
           sent_at: string | null
           stripe_session_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_name?: string | null
@@ -448,6 +461,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
