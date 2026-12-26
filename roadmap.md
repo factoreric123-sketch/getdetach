@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Add exact direct-answer sections and FAQ entries to eight existing posts; verify content preservation and rendered schema.
 - [x] Rename the store links and add a linked Detach Best Practices page; verify desktop and mobile.
 - [x] Build and verify the static Detach /links page without changing the homepage.
 - [x] Remove the social profile links from /links at the user's request, so no official URLs are needed.

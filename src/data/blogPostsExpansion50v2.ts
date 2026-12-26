@@ -600,6 +600,14 @@ In conclusion, you do not need to disappear from society to find digital peace. 
     date: "2026-04-25",
     content: `Giving up your favorite platforms can feel like a daunting task, but the benefits of leaving social media for 30 days are profound and lasting. In a world where we spend an average of two to three hours daily scrolling through feeds, stepping back allows your brain to reset from the constant dopamine loops. Many people find that their attention spans have shortened and their anxiety levels have risen due to persistent digital noise. Taking a thirty day break is the gold standard for breaking these habits and rediscovering life outside of a glass screen.
 
+## What are the benefits of taking a break from social media?
+
+The biggest benefits are better sleep, less anxiety and comparison, and more time and focus. In a 2022 University of Bath trial, people who stopped using social media for just one week reported better wellbeing and lower anxiety and depression than people who kept scrolling. Most people notice a difference within the first one to two weeks.
+
+## How do you stay off social media for a while?
+
+Log out of the apps, turn off their notifications and block them on your phone so opening them takes real effort. Tell close friends how to reach you, and plan what you'll do in the moments you'd normally scroll, especially first thing in the morning and at bedtime. A physical blocker like Detach helps because unlocking needs a card you keep in another room.
+
 ## Immediate Mental Health Benefits of Leaving Social Media for 30 Days
 
 The most commonly reported effect of a digital fast is a significant reduction in anxiety. When you stop comparing your behind the scenes life to everyone else's highlight reel, your self esteem naturally begins to recover. Constant exposure to curated perfection creates an unrealistic standard that few can maintain, leading to feelings of inadequacy. By stepping away, you remove the source of this social pressure.
@@ -660,6 +668,9 @@ The benefits of leaving social media for 30 days are visible in every aspect of 
 
 [Download Detach](https://apps.apple.com/us/app/detach-screen-break/id6759267252)`,
     faqSchema: [
+      { question: "What are the benefits of taking a break from social media?", answer: "The biggest benefits are better sleep, less anxiety and comparison, and more time and focus. In a 2022 University of Bath trial, people who stopped using social media for just one week reported better wellbeing and lower anxiety and depression than people who kept scrolling. Most people notice a difference within the first one to two weeks." },
+      { question: "How do you stay off social media for a while?", answer: "Log out of the apps, turn off their notifications and block them on your phone so opening them takes real effort. Tell close friends how to reach you, and plan what you'll do in the moments you'd normally scroll, especially first thing in the morning and at bedtime. A physical blocker like Detach helps because unlocking needs a card you keep in another room." },
+
       { question: "Will I lose my followers if I leave social media for 30 days?", answer: "No, your accounts will stay active and your followers will remain intact while you are away. Most platforms do not deactivate accounts until they have been inactive for several months or years. You can simply delete the apps from your phone to prevent access while keeping your profile safe." },
       { question: "Is it better to delete accounts or just the apps?", answer: "For a 30 day detox, deleting the apps is usually sufficient and less stressful than permanent account deletion. This allows you to remove the immediate temptation while knowing you can return once the month is over. Using a physical blocker like the Detach card can also help manage access without needing to delete your data." },
       { question: "How do I handle the boredom during the first week?", answer: "Boredom is actually a sign that your brain is beginning to reset. Use this time to engage in low stimulation activities like walking, reading a physical book, or journaling. After a few days, your brain will adjust to the slower pace and you will find it easier to stay engaged with the real world." },
